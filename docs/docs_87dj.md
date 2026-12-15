@@ -1,13 +1,13 @@
-# Changelog
+# Contributing Guide
 
-## [Unreleased]
+1. Fork the repository and clone your fork.
+2. Create a feature branch: `git checkout -b feat/my-feature`
+3. Make your changes and add tests where appropriate.
+4. Run the test suite: `pytest`
+5. Open a pull request against `main`.
 
-### Added
-- Configurable retry logic for network requests
-- Token bucket rate limiter for external API calls
+## Code Style
 
-### Fixed
-- Race condition when multiple workers write to the same log file
-- Off-by-one error in pagination offset calculation
+Follow [PEP 8](https://peps.python.org/pep-0008/) for Python code.
 
-<!-- 2026-12-15 06:11:45 -->
+<!-- 2026-12-15 23:31:58 -->
