@@ -12,4 +12,4 @@
 Client → API Gateway → Core Service → Storage Layer
 ```
 
-<!-- 2026-11-06 11:13:48 -->
+<!-- 2027-01-01 17:07:42 -->
